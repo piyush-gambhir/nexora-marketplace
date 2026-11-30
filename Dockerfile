@@ -6,7 +6,7 @@ ENV NODE_ENV=production \
     PNPM_HOME=/pnpm
 ENV PATH="$PNPM_HOME:$PATH"
 RUN apk add --no-cache libc6-compat
-RUN npm install --global --allow-scripts=pnpm pnpm@12.15.0
+RUN npm install --global --allow-scripts=pnpm pnpm@12.23.0
 
 FROM base AS deps
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
