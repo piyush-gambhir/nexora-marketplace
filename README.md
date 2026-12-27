@@ -82,3 +82,10 @@ For security-sensitive reports, follow [SECURITY.md](SECURITY.md).
 ## License
 
 [MIT](LICENSE) © 2026 Piyush Gambhir.
+
+## Guide workspace
+
+The development guide lives in [`apps/guide`](apps/guide). From the repository root, run
+`make guide-dev` for a local preview on port 3030 (Python 3 and npm), or
+`make guide-check` to check the scripts and links and build the static site in
+`apps/guide/.output` with Node.js. The guide has no runtime dependencies.
